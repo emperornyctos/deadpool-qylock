@@ -6,7 +6,7 @@ a clean and sharp sddm theme for qt6 inspired by qylock.
 
 ## features (ﾉ◕ヮ◕)ﾉ*:･ﾟ✧
 
-- live wallpaper support (mp4 / webm) with fallback image
+- live wallpaper support (mp4 / webm)
 - gif logo support
 - red falling petals
 - glass card with 0px corners
